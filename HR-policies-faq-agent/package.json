@@ -1,0 +1,35 @@
+{
+  "name": "hr-policies-faq-agent",
+  "version": "1.0.0",
+  "description": "A Mastra-powered AI agent that provides HR policy FAQ responses and answers common employee questions about company policies and procedures",
+  "main": "index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "start": "mastra start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["mastra", "hr", "policies", "faq", "employee", "questions"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ai-sdk/openai": "^1.3.22",
+    "@libsql/client": "0.15.12",
+    "@mastra/core": "0.17.1",
+    "@mastra/libsql": "0.14.2",
+    "@mastra/loggers": "0.10.12",
+    "axios": "^1.11.0",
+    "cheerio": "^1.1.2",
+    "pdf-parse": "^1.1.1",
+    "zod": "^3.25.67"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "mastra": "0.13.1",
+    "typescript": "^5.8.3"
+  }
+}
